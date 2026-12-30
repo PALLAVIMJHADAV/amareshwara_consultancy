@@ -1,0 +1,25 @@
+# Dependencies & build output
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+
+# Environment variables & secrets (NEVER commit)
+**/.env
+**/.env.local
+**/.env*.local
+!**/.env.example
+resend_api_key.txt
+*api_key*.txt
+
+# Local agent toolkit (not needed for Render/Vercel deploys)
+.agents/
+
+# Verification artifacts & logs
+**/.agent-verification/
+**/test-results/
+**/playwright-report/
+**/*.log
+npm-debug.log*
+.DS_Store
+*.tsbuildinfo

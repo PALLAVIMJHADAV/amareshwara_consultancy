@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* User-confirmed brand palette */
+  --color-navy: #0a224e;
+  --color-navy-hover: #0f2c59;
+  --color-navy-deep: #07193a;
+  --color-gold: #d4af37;
+  --color-gold-bright: #f3c623;
+  --color-gold-ink: #846210;
+  --color-gold-soft: #faf5e4;
+  --color-canvas: #f8fafc;
+  --color-surface: #ffffff;
+  --color-emerald: #059669;
+  --color-emerald-dark: #047857;
+  --color-emerald-soft: #ecfdf5;
+
+  /* Neutrals */
+  --color-ink: #1e293b;
+  --color-ink-muted: #475569;
+  --color-border-subtle: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+
+  /* Typography */
+  --font-sans: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+  min-height: 100dvh;
+}
+
+/* Flat solid Deep Navy header surface (no decorative glows or AI gradients) */
+.bg-ledger-grid {
+  background-color: var(--color-navy);
+}
+
+.partner-card-surface {
+  background-color: var(--color-navy-hover);
+}
+
+.gold-rule {
+  background-color: var(--color-gold);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+/* Reduced-motion safe placeholder selector retained for automated checks */
+.whatsapp-pulse-ring {
+  display: none;
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

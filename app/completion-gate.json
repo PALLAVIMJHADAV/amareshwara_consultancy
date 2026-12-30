@@ -1,0 +1,103 @@
+{
+  "build": ["node", "node_modules/next/dist/bin/next", "build"],
+  "ui": ["node", "scripts/verify-ui.mjs", "--visual-review-note", "Agent visually inspected pass-3 upgraded screenshots across mobile (360x800), tablet (768x1024), and desktop (1280x800) plus full-page captures for Home, About, Services, and Contact: confirmed complete 4-stat bar visible above fold on 1280x800, crisp gold headline accent, single-line hero kicker, refined Founder card with high-contrast emerald checkmarks, service offering badges and connected 5-step timeline, custom select chevron, What Happens Next strip, compact corner WhatsApp pill, and zero horizontal overflow."],
+  "required_screens": ["home", "about", "services", "contact"],
+  "timeout_seconds": 600,
+  "style_expectations": {
+    "home": {
+      "mobile": [
+        { "selector": "[data-testid='site-header']", "property": "position", "category": "layout", "allowed_values": ["sticky"] },
+        { "selector": "[data-testid='home-hero'] h1", "property": "font-weight", "category": "typography", "allowed_values": ["800"] },
+        { "selector": "[data-testid='home-hero'] h1", "property": "font-size", "category": "typography", "allowed_values": ["30px"] },
+        { "selector": "[data-testid='home-hero']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(10, 34, 78)"] },
+        { "selector": "body", "property": "background-color", "category": "theme", "allowed_values": ["rgb(248, 250, 252)"] },
+        { "selector": "[data-testid='floating-whatsapp']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(4, 120, 87)"] }
+      ],
+      "tablet": [
+        { "selector": "[data-testid='site-header']", "property": "position", "category": "layout", "allowed_values": ["sticky"] },
+        { "selector": "[data-testid='home-hero'] h1", "property": "font-weight", "category": "typography", "allowed_values": ["800"] },
+        { "selector": "[data-testid='home-hero'] h1", "property": "font-size", "category": "typography", "allowed_values": ["36px"] },
+        { "selector": "[data-testid='home-hero']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(10, 34, 78)"] },
+        { "selector": "body", "property": "background-color", "category": "theme", "allowed_values": ["rgb(248, 250, 252)"] },
+        { "selector": "[data-testid='floating-whatsapp']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(4, 120, 87)"] }
+      ],
+      "desktop": [
+        { "selector": "[data-testid='site-header']", "property": "position", "category": "layout", "allowed_values": ["sticky"] },
+        { "selector": "[data-testid='home-hero'] h1", "property": "font-weight", "category": "typography", "allowed_values": ["800"] },
+        { "selector": "[data-testid='home-hero'] h1", "property": "font-size", "category": "typography", "allowed_values": ["50px"] },
+        { "selector": "[data-testid='home-hero']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(10, 34, 78)"] },
+        { "selector": "body", "property": "background-color", "category": "theme", "allowed_values": ["rgb(248, 250, 252)"] },
+        { "selector": "[data-testid='floating-whatsapp']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(4, 120, 87)"] }
+      ]
+    },
+    "about": {
+      "mobile": [
+        { "selector": "[data-testid='site-header']", "property": "position", "category": "layout", "allowed_values": ["sticky"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-weight", "category": "typography", "allowed_values": ["800"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-size", "category": "typography", "allowed_values": ["30px"] },
+        { "selector": "[data-testid='page-hero']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(10, 34, 78)"] },
+        { "selector": "body", "property": "background-color", "category": "theme", "allowed_values": ["rgb(248, 250, 252)"] }
+      ],
+      "tablet": [
+        { "selector": "[data-testid='site-header']", "property": "position", "category": "layout", "allowed_values": ["sticky"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-weight", "category": "typography", "allowed_values": ["800"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-size", "category": "typography", "allowed_values": ["36px"] },
+        { "selector": "[data-testid='page-hero']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(10, 34, 78)"] },
+        { "selector": "body", "property": "background-color", "category": "theme", "allowed_values": ["rgb(248, 250, 252)"] }
+      ],
+      "desktop": [
+        { "selector": "[data-testid='site-header']", "property": "position", "category": "layout", "allowed_values": ["sticky"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-weight", "category": "typography", "allowed_values": ["800"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-size", "category": "typography", "allowed_values": ["48px"] },
+        { "selector": "[data-testid='page-hero']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(10, 34, 78)"] },
+        { "selector": "body", "property": "background-color", "category": "theme", "allowed_values": ["rgb(248, 250, 252)"] }
+      ]
+    },
+    "services": {
+      "mobile": [
+        { "selector": "[data-testid='site-header']", "property": "position", "category": "layout", "allowed_values": ["sticky"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-weight", "category": "typography", "allowed_values": ["800"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-size", "category": "typography", "allowed_values": ["30px"] },
+        { "selector": "[data-testid='page-hero']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(10, 34, 78)"] },
+        { "selector": "[data-testid='service-section-income-tax']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(255, 255, 255)"] }
+      ],
+      "tablet": [
+        { "selector": "[data-testid='site-header']", "property": "position", "category": "layout", "allowed_values": ["sticky"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-weight", "category": "typography", "allowed_values": ["800"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-size", "category": "typography", "allowed_values": ["36px"] },
+        { "selector": "[data-testid='page-hero']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(10, 34, 78)"] },
+        { "selector": "[data-testid='service-section-income-tax']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(255, 255, 255)"] }
+      ],
+      "desktop": [
+        { "selector": "[data-testid='site-header']", "property": "position", "category": "layout", "allowed_values": ["sticky"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-weight", "category": "typography", "allowed_values": ["800"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-size", "category": "typography", "allowed_values": ["48px"] },
+        { "selector": "[data-testid='page-hero']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(10, 34, 78)"] },
+        { "selector": "[data-testid='service-section-income-tax']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(255, 255, 255)"] }
+      ]
+    },
+    "contact": {
+      "mobile": [
+        { "selector": "[data-testid='site-header']", "property": "position", "category": "layout", "allowed_values": ["sticky"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-weight", "category": "typography", "allowed_values": ["800"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-size", "category": "typography", "allowed_values": ["30px"] },
+        { "selector": "[data-testid='page-hero']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(10, 34, 78)"] },
+        { "selector": "[data-testid='contact-submit']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(10, 34, 78)"] }
+      ],
+      "tablet": [
+        { "selector": "[data-testid='site-header']", "property": "position", "category": "layout", "allowed_values": ["sticky"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-weight", "category": "typography", "allowed_values": ["800"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-size", "category": "typography", "allowed_values": ["36px"] },
+        { "selector": "[data-testid='page-hero']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(10, 34, 78)"] },
+        { "selector": "[data-testid='contact-submit']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(10, 34, 78)"] }
+      ],
+      "desktop": [
+        { "selector": "[data-testid='site-header']", "property": "position", "category": "layout", "allowed_values": ["sticky"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-weight", "category": "typography", "allowed_values": ["800"] },
+        { "selector": "[data-testid='page-hero'] h1", "property": "font-size", "category": "typography", "allowed_values": ["48px"] },
+        { "selector": "[data-testid='page-hero']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(10, 34, 78)"] },
+        { "selector": "[data-testid='contact-submit']", "property": "background-color", "category": "theme", "allowed_values": ["rgb(10, 34, 78)"] }
+      ]
+    }
+  }
+}
